@@ -1,0 +1,330 @@
+@media (max-width: 900px) {
+.login-card {
+grid-template-columns: 1fr;
+}
+
+.login-hero {
+min-height: 320px;
+}
+
+.welcome-vertical {
+left: 10px;
+}
+
+.login-form {
+padding: 36px 32px 44px;
+}
+}
+
+@media (max-width: 560px) {
+.login-page {
+padding: 20px 12px;
+}
+
+.login-form {
+padding: 28px 22px 36px;
+}
+
+.welcome-vertical {
+font-size: 12px;
+letter-spacing: 4px;
+}
+
+.captcha-row {
+grid-template-columns: 1fr;
+justify-items: stretch;
+}
+
+.captcha-code {
+text-align: center;
+}
+
+.captcha-refresh {
+justify-self: center;
+}
+
+.forgot-actions {
+flex-direction: column;
+align-items: stretch;
+}
+
+.btn-secondary,
+.btn-primary {
+width: 100%;
+}
+
+.otp-actions {
+flex-direction: column;
+}
+
+.remember-actions {
+justify-content: center;
+}
+.common-top-padding {
+margin-top: 70px;
+margin-bottom: 30px;
+}
+.tab-content-panel{
+margin-top: 15px;  
+}
+.custom-label{
+margin-top: 10px;
+}
+.custom-submit-btn{
+margin-top: 20px; 
+}
+.add-user-new-btn{
+margin-top:0px;
+}
+.user-admin-style {
+margin-top: 5px;
+font-size: 13px;
+}
+.show-bassword-topalign {
+margin-top: 0px;
+}
+.container-fluid{
+padding-left: 15px;
+padding-right: 15px;
+
+}
+.side-nav .active {
+background: #e2e8f0;
+padding: 10px 5px;
+border-radius: 4px;
+}
+.side-nav button, .side-nav a{
+padding: 7px 6px;  
+}
+.NxMpW{
+overflow-x: auto !important;
+}
+
+.product-row{
+flex-direction: row;
+align-items: center;
+gap: 12px;
+flex-wrap: nowrap;
+overflow-x: auto;
+}
+
+.product-row .form-check{
+width: auto;
+}
+}
+
+@media (min-width: 600px) {
+
+}
+
+@media (max-width: 900px) {
+.dashboard-header {
+height: 56px;
+flex-wrap: nowrap;
+}
+
+.dashboard-header .container-fluid {
+padding: 0 12px;
+}
+
+.header-right-items {
+margin-left: auto;
+}
+
+.nav-toggle {
+display: grid !important;
+}
+
+.user-dropdown {
+min-width: 160px;
+}
+
+.brand img {
+width: 150px;
+}
+
+.user-trigger {
+padding: 6px 10px;
+font-size: 13px;
+}
+
+.user-name {
+display: none;
+}
+
+.last-login {
+display: none;
+}
+
+.device-trigger {
+display: none;
+}
+
+.device-wrap {
+display: none;
+}
+
+.user-icon {
+display: inline-flex;
+}
+
+.user-trigger {
+min-width: 44px;
+padding: 6px 10px;
+}
+
+.user-trigger .caret {
+margin-left: 2px;
+}
+
+.user-dropdown {
+right: 0;
+min-width: 140px;
+}
+
+.side-menu {
+width: 310px;
+}
+
+.dashboard-main {
+padding: 124px 14px 24px;
+}
+
+.sub-header {
+display: none;
+}
+
+.table-toolbar {
+flex-direction: column;
+align-items: stretch;
+}
+
+.toolbar-left,
+.toolbar-right {
+width: 100%;
+justify-content: stretch;
+}
+
+.export-btn {
+width: 100%;
+}
+
+.search-box,
+.search-box input {
+width: 100%;
+}
+
+.side-item {
+display: flex;
+flex-direction: column;
+gap: 6px;
+}
+
+.side-toggle {
+width: 100%;
+}
+
+.side-toggle i {
+font-size: 12px;
+}
+
+.side-toggle.open i {
+transform: rotate(180deg);
+}
+
+.side-sub {
+display: none;
+padding-left: 12px;
+gap: 6px;
+flex-direction: column;
+}
+
+.side-sub.open {
+display: flex;
+}
+
+.side-sub a {
+font-weight: 500;
+padding: 3px 5px;
+border-radius: 8px;
+background: unset;
+}
+
+.dashboard-hero {
+flex-direction: column;
+align-items: flex-start;
+}
+
+.tab-panel {
+margin-top: 16px;
+}
+
+.restrict-time-table {
+border: 1px solid #cbd5e1;
+}
+
+.restrict-time-table thead {
+display: none;
+}
+
+.restrict-time-table tbody,
+.restrict-time-table tr,
+.restrict-time-table td {
+display: block;
+width: 100%;
+}
+
+.restrict-time-table td {
+border-right: none;
+border-bottom: 1px solid #cbd5e1;
+}
+
+.restrict-time-table td::before {
+content: attr(data-day);
+display: block;
+font-weight: 600;
+font-size: 12px;
+color: #1c2a32;
+margin-bottom: 6px;
+}
+
+.role-matrix-table th,
+.role-matrix-table td{
+font-size: 12px;
+white-space: nowrap;
+}
+
+.role-module-select{
+max-width: 100%;
+width: 100%;
+}
+
+.module-header-row{
+width: 100%;
+justify-content: center;
+flex-direction: column;
+align-items: stretch;
+gap: 6px;
+}
+
+.policy-actions {
+flex-direction: column;
+align-items: stretch;
+}
+
+.policy-text {
+width: 100%;
+}
+
+.policy-buttons {
+width: 100%;
+display: flex;
+flex-direction: column;
+gap: 10px;
+}
+
+.policy-buttons .btn {
+width: 100%;
+}
+
+}
